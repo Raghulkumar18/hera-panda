@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Hera Panda 🌷</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+
+<body>
+
+    <h1>🌷 Our Private Universe 🐼</h1>
+
+    <div class="slideshow">
+        {% for memory in memories %}
+        <div class="slide">
+            <img src="{{ url_for('static', filename='uploads/' + memory.filename) }}">
+            <p>{{ memory.title }}</p>
+        </div>
+        {% endfor %}
+    </div>
+
+    <img class="panda" src="https://media.giphy.com/media/1BcfiGlOGXzQbW9fZ0/giphy.gif">
+
+</body>
+
+</html>

@@ -1,0 +1,33 @@
+body {
+    background: linear-gradient(to right, #ffdde1, #ee9ca7);
+    text-align: center;
+    font-family: Arial;
+}
+
+.slideshow img {
+    width: 300px;
+    border-radius: 15px;
+    margin: 10px;
+}
+
+.panda {
+    width: 120px;
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    animation: float 3s ease-in-out infinite;
+}
+
+@keyframes float {
+    0% {
+        transform: translateY(0px);
+    }
+
+    50% {
+        transform: translateY(-15px);
+    }
+
+    100% {
+        transform: translateY(0px);
+    }
+}
